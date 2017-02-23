@@ -1,5 +1,3 @@
-# Prototype: Polymer 2 Element Component in TypeScript with TSX template using Webpack
-
 NerdyComponents aim to align Web Components with today's advanced tooling trends geared towards large-scale applications. Some assumptions behind NerdyComponents are that such applications: 1) benefit from features like ES2015 imports and other features making transpilation and bundling necessary, 2) involve many files and large teams making it essential to rely on smart editing features like intellisense, 3) often use third-party component or reuse components across projects requiring mechanisms for component modularity.
 
 ## Proof of Concept
